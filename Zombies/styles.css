@@ -1,0 +1,156 @@
+/* --- Estilos Generales --- */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* --- COLUMNA 1: Registro (R0-04) --- */
+.column-registro {
+    background-color: #fcf6d6;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.panel-header h2 {
+    background-color: #d1dfc5;
+    margin: 0;
+    padding: 10px;
+    border-bottom: 3px solid #fff;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.table-container {
+    min-height: 300px;
+    background-color: #ece3aa; /* Color JSON */
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; border-bottom: 2px solid #000; padding-bottom: 5px; font-size: 1rem; }
+td { padding: 8px 0; border-bottom: 1px solid #ccc; vertical-align: middle; }
+
+/* ESTILOS NUEVOS PARA SELECCIÓN Y EDICIÓN */
+tr {
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Clase para resaltar la fila seleccionada */
+tr.selected-row {
+    background-color: #95d7b1 !important; /* Verde del tema */
+    font-weight: bold;
+}
+
+.status-box {
+    width: 30px; height: 30px; color: white; font-weight: bold;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 4px; font-size: 1.2rem;
+    cursor: pointer; /* Indica que se puede clicar */
+    transition: transform 0.1s;
+}
+
+.status-box:hover {
+    transform: scale(1.1); /* Efecto visual al pasar mouse */
+}
+
+.status-s { background-color: #28a745; }
+.status-i { background-color: #dc3545; }
+
+/* Formulario */
+.form-section {
+    background-color: #d1dfc5;
+    padding: 15px; border-radius: 10px; margin-top: auto;
+}
+.form-header-btn {
+    background-color: #95d7b1; /* Color JSON */
+    padding: 10px; text-align: center; font-weight: bold;
+    border-radius: 5px; margin-bottom: 15px; color: #000;
+}
+input {
+    width: 100%; padding: 10px; margin-bottom: 8px;
+    border: 1px solid #ccc; background-color: rgba(255, 255, 255, 0.9); box-sizing: border-box;
+}
+.status-selector { margin-bottom: 10px; }
+.status-buttons { display: flex; gap: 10px; margin-top: 5px; }
+.btn-status { flex: 1; padding: 5px; cursor: pointer; border: 1px solid #999; }
+.btn-status.active { background-color: #444; color: white; }
+
+.buttons-container { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-top: 10px; }
+.btn { border: none; padding: 10px; font-size: 1.5rem; cursor: pointer; border-radius: 5px; }
+.btn-green { background-color: #8affbf; }
+.btn-red { background-color: #ff9b9b; }
+.btn-grey { background-color: #7a7a7a; color: white; }
+
+/* --- COLUMNA 2: Recursos --- */
+.column-recursos { display: flex; flex-direction: column; gap: 20px; }
+
+.stat-card {
+    background-color: #efebb6;
+    padding: 0 0 15px 0;
+    text-align: center;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.header-special {
+    background-color: #95d7b1; /* Color JSON */
+    padding: 10px; text-align: left; font-weight: bold; font-size: 1.2rem;
+    border-bottom: 1px solid #aaa;
+}
+
+.alarm-container { padding: 10px; display: flex; flex-direction: column; align-items: center; }
+.alarm-circle {
+    width: 80px; height: 80px; border-radius: 50%;
+    background-color: #ccc; border: 3px solid #555;
+    margin-bottom: 5px; transition: background-color 0.5s ease;
+}
+.alarm-text { font-weight: bold; margin-bottom: 5px; }
+.resource-status-msg {
+    font-size: 0.9rem; margin: 10px 0 5px 0; font-style: italic; font-weight: bold;
+}
+
+.progress-bg {
+    background-color: #fff; height: 25px; width: 90%;
+    margin: 5px auto; border: 1px solid #999; border-radius: 5px; overflow: hidden;
+}
+
+.progress-bar { height: 100%; transition: width 0.5s ease, background-color 0.5s ease; }
+.stat-value { font-size: 1.5rem; font-weight: bold; }
+
+/* --- COLUMNA 3: Acciones --- */
+.column-acciones { display: flex; flex-direction: column; gap: 20px; }
+.action-card {
+    background-color: #fcf6d6; flex: 1;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    border-radius: 5px; text-decoration: none; color: inherit;
+    border: 2px solid #d1dfc5; transition: transform 0.2s;
+}
+.action-card:hover { transform: scale(1.02); background-color: #fffbe6; }
+.btn-bitacora { background-color: #ece3aa; border: 3px solid #768e66; }
+.icon { font-size: 3rem; margin-top: 10px; }
+
+@media (max-width: 768px) {
+    .main-container { grid-template-columns: 1fr; }
+}

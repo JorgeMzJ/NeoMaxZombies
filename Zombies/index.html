@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultora NeoMax - Dashboard Z</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>DASHBOARD SUPERVIVENCIA</h1>
+    </header>
+
+    <div class="main-container">
+        
+        <section class="panel column-registro">
+            <div class="panel-header">
+                <h2>Registro de Personas</h2>
+            </div>
+            
+            <div class="table-container">
+                <table id="lista-personas">
+                    <thead>
+                        <tr>
+                            <th>Est</th>
+                            <th>Nombre</th>
+                            <th>Oficio</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-supervivientes-body">
+                        </tbody>
+                </table>
+            </div>
+
+            <div class="form-section">
+                <div class="form-header-btn">Registrar Nuevo Superviviente</div>
+                
+                <div class="input-group">
+                    <input type="text" id="input-nombre" placeholder="Nombre y Apellido">
+                    <input type="text" id="input-oficio" placeholder="Oficio">
+                </div>
+
+                <div class="status-selector">
+                    <label>Estado Inicial:</label>
+                    <div class="status-buttons">
+                        <button id="btn-set-sano" class="btn-status active">Sano (S)</button>
+                        <button id="btn-set-infectado" class="btn-status">Infectado (I)</button>
+                    </div>
+                </div>
+                
+                <div class="buttons-container">
+                    <button id="btn-confirmar" class="btn btn-green" title="Confirmar">
+                        ✅
+                    </button>
+                    <button id="btn-cancelar" class="btn btn-red" title="Cancelar">
+                        ❌
+                    </button>
+                    <button id="btn-borrar" class="btn btn-grey" title="Borrar Seleccionado">
+                        🗑️
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="column-recursos">
+            
+            <div class="stat-card">
+                <div class="stat-header header-special">Alarma Zombies 🧟</div>
+                <div class="alarm-container">
+                    <div id="zombie-alarm-circle" class="alarm-circle"></div>
+                    <div id="zombie-alarm-status" class="alarm-text">Calculando...</div>
+                </div>
+                <div class="progress-bg">
+                    <div id="bar-zombies" class="progress-bar" style="width: 50%;"></div>
+                </div>
+                <div id="text-zombies" class="stat-value">--</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header header-special">Agua 💧</div>
+                <div id="agua-status-msg" class="resource-status-msg">Verificando nivel...</div>
+                <div class="progress-bg">
+                    <div id="bar-agua" class="progress-bar" style="width: 90%;"></div>
+                </div>
+                <div id="text-agua" class="stat-value">--L</div>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-header header-special">Comida 🍗</div>
+                <div id="comida-status-msg" class="resource-status-msg">Verificando despensa...</div>
+                <div class="progress-bg">
+                    <div id="bar-comida" class="progress-bar" style="width: 80%;"></div>
+                </div>
+                <div id="text-comida" class="stat-value">--k</div>
+            </div>
+        </section>
+
+        <section class="column-acciones">
+            
+            <a class="action-card" href="primeros_auxilios.html">
+                <h3>Catálogo de Primeros Auxilios</h3>
+                <div class="icon">💊</div>
+            </a>
+            
+            <a class="action-card btn-bitacora" href="bitacora.html">
+                <h3>Bitácora</h3>
+                <div class="icon">✏️</div>
+            </a>
+        </section>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

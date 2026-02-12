@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Primeros Auxilios</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Estilos específicos para esta página */
+        .catalog-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .procedure-card {
+            border-bottom: 2px solid #ece3aa;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        .procedure-summary {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 10px;
+            background-color: #fcf6d6; /* Beige del tema */
+            padding: 5px;
+            border-left: 4px solid #95d7b1; /* Verde del tema */
+        }
+        .procedure-image-container {
+            text-align: center;
+            margin-top: 15px; /* Margen superior para asegurar que esté DEBAJO */
+        }
+        .procedure-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            width: 300px; /* Tamaño controlado */
+        }
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 20px;
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="catalog-container">
+        <header>
+            <a href="index.html" class="back-btn">← Volver al Dashboard</a>
+            <h1>Catálogo de Primeros Auxilios 💊</h1>
+        </header>
+
+        <section class="procedure-card">
+            <h2>1. Control de Hemorragias Graves</h2>
+            <div class="procedure-summary">
+                Resumen: Aplicar presión inmediata para detener la pérdida de sangre y evitar el shock.
+            </div>
+            <ol>
+                <li><strong>Presión Directa:</strong> Aplica presión firme sobre la herida con un paño limpio.</li>
+                <li><strong>Elevación:</strong> Si es posible, eleva la extremidad herida por encima del corazón.</li>
+                <li><strong>Torniquete:</strong> Solo como último recurso si la presión no funciona, aplicar 5cm por encima de la herida.</li>
+            </ol>
+            <div class="procedure-image-container">
+                <img src="https://th.bing.com/th/id/OIP.Cg9_XeTt2xXcWrpRHtn1lwHaFj?w=219&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Hemorragia" class="procedure-img">
+            </div>
+        </section>
+
+        <section class="procedure-card">
+            <h2>2. Tratamiento de Fracturas 🦴</h2>
+            <div class="procedure-summary">
+                Resumen: Inmovilizar la zona afectada para prevenir daños mayores a tejidos y nervios.
+            </div>
+            <ol>
+                <li><strong>No mover:</strong> No intentes acomodar el hueso.</li>
+                <li><strong>Entablillar:</strong> Usa tablas o ramas rígidas a los lados de la fractura.</li>
+                <li><strong>Sujetar:</strong> Venda las tablillas firmemente pero sin cortar la circulación.</li>
+            </ol>
+            <div class="procedure-image-container">
+                <img src="https://th.bing.com/th/id/OIP.T8fQG2Ttsxi5wJLqs5du2AHaFL?w=221&h=180&c=7&r=0&o=7&pid=1.7&rm=3" alt="Fractura" class="procedure-img">
+            </div>
+        </section>
+
+        <section class="procedure-card">
+            <h2>3. Heridas por Mordedura o Arañazo</h2>
+            <div class="procedure-summary">
+                Resumen: Limpieza profunda inmediata para reducir drásticamente el riesgo de infección viral.
+            </div>
+            <ol>
+                <li><strong>Lavado Rápido:</strong> Lavar con agua y jabón abundante por 5-10 minutos.</li>
+                <li><strong>Desinfección:</strong> Aplicar alcohol o yodo generosamente.</li>
+                <li><strong>Aislar:</strong> Cubrir la herida y mantener a la persona en observación separada.</li>
+            </ol>
+            <div class="procedure-image-container">
+                <img src="https://tse1.explicit.bing.net/th/id/OIP.EYMxLsx4SosDpdf3FTWtpgHaEB?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Mordedura" class="procedure-img">
+            </div>
+        </section>
+
+        <section class="procedure-card">
+            <h2>4. Reanimación Cardiopulmonar (RCP)</h2>
+            <div class="procedure-summary">
+                Resumen: Maniobra de emergencia para mantener el flujo de sangre oxigenada al cerebro.
+            </div>
+            <ol>
+                <li><strong>Verificar:</strong> Comprobar conciencia y respiración.</li>
+                <li><strong>Posición:</strong> Colocar manos en el centro del pecho.</li>
+                <li><strong>Compresiones:</strong> Realizar 30 compresiones fuertes y rápidas (100-120 por minuto).</li>
+                <li><strong>Repetir:</strong> Continuar ciclos hasta que la persona responda.</li>
+            </ol>
+            <div class="procedure-image-container">
+                <img src="https://img.europapress.es/fotoweb/fotonoticia_20150722072934_640.jpg" alt="RCP" class="procedure-img">
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>
